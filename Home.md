@@ -7,6 +7,7 @@ None of the code posted here comes with any official support from Cisco
 * UMB - Umbrella
 * FP - FirePower
 * STW - Stealth Watch
+* TR - Threat Response
 
 ## Naming Requirements:
 All names are lower case and delimited by - (minus, dec 45, escapde code \x2D)  

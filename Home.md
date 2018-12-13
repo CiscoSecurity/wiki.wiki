@@ -2,12 +2,13 @@
 None of the code posted here comes with any official support from Cisco
 
 ## Abbreviations of product names:
-* TG - Threat Grid
 * AMP - AMP for Endpoints
-* UMB - Umbrella
 * FP - FirePower
-* STW - Stealth Watch
+* INV - Umbrella Investigate
+* TG - Threat Grid
 * TR - Threat Response
+* STW - Stealth Watch
+* UMB - Umbrella
 
 ## Naming Requirements:
 All names are lower case and delimited by - (minus, dec 45, escapde code \x2D)  

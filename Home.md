@@ -16,13 +16,19 @@ All names are lower case and delimited by - (minus, dec 45, escapde code \x2D)
 Names are broken into 3 sections:  
 (product abbreviation) - (level) - (descriptive name)
 
-For example: tg-04-indicator-to-ips-domains  
-tg = product abbreviation  
-04 = level  
-indicator-to-ips-domains = descriptive name
+For example: **tg-04-indicator-to-ips-domains**  
+
+| product abbreviation| level | descriptive name |
+| :---: | :---: | :---: |
+| tg | 04 | indicator-to-ips-domains |
 
 When two or more products are leveraged the product abbreviations will be in the order the APIs are queried. If the order the APIs are queried does not matter the product abbreviations will be in alphabetical order.
 
+For example: **tg-amp-03-get-samples-add-to-scd**
+
+| product abbreviation| level | descriptive name |
+| :---: | :---: | :---: |
+| tg-amp | 03 | get-samples-add-to-scd |
 
 ## Levels:
 **01**: The absolute basics. Each script does exactly one very basic thing with only one product. For example: Queries a single endpoint and prints the response. These are in no way comprehensive, they do not explore every possible parameter for a given endpoint. They will typically include the minimum number parameters for a given endpoint. 

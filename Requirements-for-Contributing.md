@@ -6,6 +6,6 @@
 5. Credential variables must adhere to [API Credentials Naming Convention](https://github.com/CiscoSecurity/wiki/wiki/API-Credentials-Naming-Convention)
 6. Must use concise and descriptive variable names
 7. If a configuration file is used it must be loaded with configparser and follow the config file template
-8. You must join the [Gitter](https://gitter.im) Room to provide support for your code
+8. You must join the appropriate [Gitter](https://gitter.im) Room to provide support for your code
 9. You must keep track and respond to issues opened in your repositories
 

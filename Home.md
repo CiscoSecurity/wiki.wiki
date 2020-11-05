@@ -8,6 +8,8 @@ None of the code posted here comes with any official support from Cisco
 * TG - Threat Grid
 * TR - Threat Response
 * STW - Stealth Watch
+* SX - SecureX
+* SXO - SecureX Orchestration
 * UMB - Umbrella
 
 ## Naming Requirements:

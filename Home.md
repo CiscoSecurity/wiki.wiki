@@ -2,14 +2,14 @@
 None of the code posted here comes with any official support from Cisco
 
 ## Abbreviations of product names:
-* AMP - AMP for Endpoints
-* FP - FirePower
+* AMP - Secure Endpoint (formerly AMP for Endpoints)
+* FP - Secure Firewall Threat Defense Manager (formerly Firepower Management Center)
 * INV - Umbrella Investigate
-* TG - Threat Grid
-* TR - Threat Response
-* STW - Stealth Watch
+* TG - Secure Malware Analytics (formerly Threat Grid)
+* TR - SecureX threat response
+* STW - Secure Network Analytics (formerly Cisco Stealthwatch)
 * SX - SecureX
-* SXO - SecureX Orchestration
+* SXO - SecureX orchestration
 * UMB - Umbrella
 
 ## Naming Requirements:

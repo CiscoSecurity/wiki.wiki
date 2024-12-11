@@ -6,11 +6,13 @@ None of the code posted here comes with any official support from Cisco
 * FP - Secure Firewall Threat Defense Manager (formerly Firepower Management Center)
 * INV - Umbrella Investigate
 * TG - Secure Malware Analytics (formerly Threat Grid)
-* TR - SecureX threat response
+* TR - Cisco XDR Investigate
 * STW - Secure Network Analytics (formerly Cisco Stealthwatch)
-* SX - SecureX
-* SXO - SecureX orchestration
+* SX - Cisco XDR
+* SXO - Cisco XDR Automate
 * UMB - Umbrella
+* SPL - Splunk
+* TE - Thousand Eyes
 
 ## Naming Requirements:
 All names are lower case and delimited by - (minus, dec 45, escapde code \x2D)  
